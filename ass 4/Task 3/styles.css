@@ -1,0 +1,33 @@
+@media (max-width: 576px) {
+      h1 { font-size: 1.5rem; }
+      .sidebar { margin-top: 30px; }
+    }
+
+@media (min-width: 577px) and (max-width: 991px) {
+  h1 { font-size: 1.75rem; }
+  .sidebar { margin-top: 15px; }
+  .sidebar p {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+
+@media (min-width: 992px) {
+  h1 { font-size: 2rem; }
+  .sidebar { margin-top: 0; }
+}
+
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      flex: 1;
+    }
